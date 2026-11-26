@@ -1,6 +1,6 @@
 # news-image-20261125
 
-![make.fun](https://img.shields.io/badge/make.fun-news--image--20261125-blue) ![entry](https://img.shields.io/badge/entry-1024x1024%20PNG-success) ![license](https://img.shields.io/badge/license-MIT-green)
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261125) ![entry](https://img.shields.io/badge/entry-1024x1024%20PNG-success) ![license](https://img.shields.io/badge/license-MIT-green)
 
 Deterministic PIL collage summing up Wednesday **25 November 2026**'s world news, entered in [make.fun's news-image-20261125](https://make.fun/bounty/news-image-20261125) ($100 pool, top 50 win rates share).
 
